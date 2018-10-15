@@ -25,7 +25,11 @@ ID	/Name	              /Designator	    /Footprint
 
 
 ### After the storm.
-Now, we now what we want in our project, so is the moment to study each component (Max/min voltage, Max/min Intensity, heat dissipetion, dimensions, etc...).
+Now, we now what we want in our project, so is the moment to study each component (Max/min voltage, Max/min Intensity, heat dissipation, dimensions, etc...).
+The most important component in this project is the IC **TPA3122D2N**, because it's which 
+makes it possible to amplify the signal input. So this is the buddy we have to study everything.
+
+![](http://www.dzsc.com/icstock/uploadfile/200989111349689.jpg)
 
 ### Start with schematic.
 In that moment, we now what we need in the project, so it's time to start designing our schematic. We can take a look on the datasheet of our Audio amplifier to now more about the design.

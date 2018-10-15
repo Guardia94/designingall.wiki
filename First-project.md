@@ -33,5 +33,6 @@ makes it possible to amplify the signal input. So this is the buddy we have to s
 
 ### Start with schematic.
 In that moment, we now what we need in the project, so it's time to start designing our schematic. We can take a look on the datasheet of our Audio amplifier to now more about the design.
-This is how look my schematic:
+
+### PCB design
 
